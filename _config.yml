@@ -8,12 +8,12 @@ middle_name:
 last_name: Liao
 email: andrewliao11@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Yuan-Hong (Andrew) Liao works on video large language models at ByteDance, with research interests in multimodal reasoning, grounding, and learning from feedback.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Yuan-Hong Liao, Andrew Liao, multimodal learning, video understanding, vision-language models, post-training, visual grounding
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: logo.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -104,7 +104,7 @@ zotero_username: # your zotero username
 wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 
 contact_note: >
-  Feel free to shoot me an email regarding Ph.D. applications, research chat, or any question regarding my previous papers.
+  Feel free to email me about research, collaborations, or my papers.
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
