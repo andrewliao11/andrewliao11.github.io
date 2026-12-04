@@ -1,5 +1,39 @@
 ---
 ---
+@InProceedings{acuna2026longgroundedthoughts,
+  title={Long Grounded Thoughts: Synthesizing Visual Problems and Reasoning Chains at Scale},
+  author={David Acuna and Chao-Han Huck Yang and Yuntian Deng and Jaehun Jung and Ximing Lu and Prithviraj Ammanabrolu and Hyunwoo Kim and Yuan-Hong Liao and Yejin Choi},
+  booktitle={Proceedings of the 43rd International Conference on Machine Learning},
+  series={Proceedings of Machine Learning Research},
+  volume={306},
+  pages={473--496},
+  year={2026},
+  month={July},
+  publisher={PMLR},
+  url={https://proceedings.mlr.press/v306/acuna26a.html},
+  html={https://proceedings.mlr.press/v306/acuna26a.html},
+  pdf={https://arxiv.org/pdf/2511.05705},
+  website={https://nvlabs.github.io/LongGroundedThoughts/},
+  abbr={ICML},
+  selected={true},
+  bibtex_show={true}
+}
+
+@InProceedings{Tsai_2026_CVPR,
+  title={Pointing at Parts: Training-Free Few-Shot Grounding in Multimodal LLMs},
+  author={Shiang-Feng Tsai and Yuan-Hong Liao and Jin-Cheng Jhang and Nan Qiao and Min Sun},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month={June},
+  year={2026},
+  pages={33922--33932},
+  url={https://openaccess.thecvf.com/content/CVPR2026/html/Tsai_Pointing_at_Parts_Training-Free_Few-Shot_Grounding_in_Multimodal_LLMs_CVPR_2026_paper.html},
+  pdf={https://openaccess.thecvf.com/content/CVPR2026/papers/Tsai_Pointing_at_Parts_Training-Free_Few-Shot_Grounding_in_Multimodal_LLMs_CVPR_2026_paper.pdf},
+  code={https://github.com/seantsai1105/Pointing-at-Parts},
+  abbr={CVPR},
+  selected={true},
+  bibtex_show={true}
+}
+
 @InProceedings{liao2025longperceptualthoughts,
 title={LongPerceptualThoughts: Distilling System-2 Reasoning  for System-1 Perception},
 abstract={Recent reasoning models through test-time scaling have demonstrated that long chain-of-thoughts can unlock substantial performance boosts in hard reasoning tasks such as math and code. However, the benefit of such long thoughts for system-2 reasoning is relatively less explored in other domains such as perceptual tasks where shallower, system-1 reasoning seems sufficient. In this paper, we introduce LongPerceptualThoughts, a new synthetic dataset with 30K long-thought traces for perceptual tasks. The key challenges in synthesizing elaborate reasoning thoughts for perceptual tasks are that off-the-shelf models are not yet equipped with such thinking behavior and that it is not straightforward to build a reliable process verifier for perceptual tasks. Thus, we propose a novel three-stage data synthesis framework that first synthesizes verifiable multiple-choice questions from dense image descriptions, then extracts simple CoTs from VLMs for those verifiable problems, and finally expands those simple thoughts to elaborate long thoughts via frontier reasoning models. In controlled experiments with a strong instruction-tuned 7B model, we demonstrate notable improvements over existing visual reasoning data-generation methods. Our model, trained on the generated dataset, achieves an average +3.4 points improvement over 5 vision-centric benchmarks, including +11.8 points on V* Bench. Notably, despite being tuned for vision tasks, it also improves performance on the text reasoning benchmark, MMLU-Pro, by +2 points.},
@@ -56,7 +90,7 @@ abstract={In object detection, varying annotation protocols across datasets can 
 pdf={https://openreview.net/pdf?id=ChHx5ORqF0}, 
 website={}, 
 code={https://github.com/andrewliao11/label_transfer}, 
-selected={true},   
+selected={false},
 bibtex_show={true},
 preview={label_transfer.png}
 }
@@ -85,7 +119,7 @@ preview={label_transfer.png}
     pdf={https://openaccess.thecvf.com/content/CVPR2021/papers/Liao_Towards_Good_Practices_for_Efficiently_Annotating_Large-Scale_Image_Classification_Datasets_CVPR_2021_paper.pdf}, 
     website={}, 
     code={https://github.com/fidler-lab/efficient-annotation-cookbook}, 
-    selected={true},   
+    selected={false},
     bibtex_show={true},
     preview={good_practices.png}
 }
