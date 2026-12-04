@@ -2,7 +2,7 @@
 layout: about
 title: This is Andrew!
 permalink: /
-subtitle: '<span style="color: #3c8cff;">ByteDance</span> · Multimodal learning and video understanding'
+subtitle: '<span style="color: #3c8cff;">ByteDance</span> · Multimodal learning and video understanding · San Jose, California'
 
 profile:
   align: right
@@ -24,9 +24,12 @@ My work connects three themes:
 - **Spatial understanding and grounding.** Helping models locate fine-grained visual evidence and reason about spatial relationships: [Pointing at Parts (CVPR 2026)](https://github.com/seantsai1105/Pointing-at-Parts) and [quantitative spatial reasoning (EMNLP 2024)](https://arxiv.org/abs/2409.09788).
 - **Data for visual learning.** Improving supervision through [label transfer (ICLR 2024)](https://openreview.net/forum?id=ChHx5ORqF0) and [efficient annotation (CVPR 2021)](https://arxiv.org/abs/2104.12690).
 
-See my [publications]({{ '/publications/' | relative_url }}) and [Google Scholar](https://scholar.google.com/citations?user=cL05XGsAAAAJ), or get in touch by [email](mailto:andrewliao11@gmail.com).
+See my [publications]({{ '/publications/' | relative_url }}) and [Google Scholar](https://scholar.google.com/citations?user=cL05XGsAAAAJ).
+
+I’m based in **San Jose, California**. If you’re in the Bay Area, I’m always happy to meet for coffee and chat about research—feel free to [email me](mailto:andrewliao11@gmail.com).
 
 <details>
 <summary>Previous experiences</summary>
 During my Ph.D., I interned at NVIDIA's Toronto AI Lab in 2022–2023 and Amazon's Astros team in 2024. Earlier, I was a visiting student at Vector Institute and USC in 2018 and 2017, respectively. I began my AI research at National Tsing Hua University, supervised by Prof. Min Sun.
 </details>
+
