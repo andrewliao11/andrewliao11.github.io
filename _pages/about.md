@@ -2,32 +2,31 @@
 layout: about
 title: This is Andrew!
 permalink: /
-subtitle: <a href='#'>University of Toronto, Vector Institute</a>
+subtitle: ByteDance · Multimodal learning and video understanding
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Toronto, Canada</p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-:star: **I am on the job market for an industry role starting mid 2025. If my research aligns with your needs, please feel free to reach out via [email](mailto:andrewliao11@gmail.com).**
+I work on **video large language models at ByteDance**, spanning post-training, evaluation, video compression, and audio-visual alignment. I completed my Ph.D. at the [University of Toronto](https://www.utoronto.ca) and Vector Institute in 2025, advised by [Prof. Sanja Fidler](https://www.cs.utoronto.ca/~fidler/).
 
-I am a final-year Ph.D. student at the [University of Toronto](https://www.utoronto.ca) and Vector Institute. I am fortunate to be supervised by [Prof. Sanja Fidler](http://www.cs.utoronto.ca/~fidler/index.html). 
-Previously, I was an CV/ML scientist intern at NVIDIA Toronto AI lab in 2022 - 2023 and Amazon Astros team in 2024. 
+My research centers on **multimodal models that reason from visual and auditory evidence**. My long-term goal is to develop models that actively gather evidence, use tools and external knowledge, and refine their actions through interaction and feedback. I am particularly interested in how models can learn where to look, what to listen to, and when to investigate further.
 
-My research surrounds two essential aspects: visual data labeling and vision-language models:
-- **🖼️ Improving visual labels**: Visual labeling: I develop methods to reduce crowdsourced labeling costs [[CVPR'21](https://arxiv.org/abs/2104.12690)] and fix semantic inconsistencies in real-world datasets [[ICLR'24](https://openreview.net/forum?id=ChHx5ORqF0)].
-- **🧠 Vision-language models**: I enhance vision-language models in spatial reasoning [[EMNLP'24](https://arxiv.org/abs/2409.09788)], enable self-correction during inference [[CVPR'25](https://arxiv.org/abs/2404.06510v1)], and promote system-2 thinking in vision-centric tasks [[arxiv'25](https://arxiv.org/abs/2504.15362)]
+My work connects three themes:
 
-Check my resume [here](./assets/pdf/yuan-hong_liao_UofT_resume.pdf) (last updated in April 2025)
+- **Multimodal reasoning and post-training.** Learning from synthetic reasoning data and feedback, including [Long Grounded Thoughts (ICML 2026)](https://proceedings.mlr.press/v306/acuna26a.html), [LongPerceptualThoughts (COLM 2025)](https://arxiv.org/abs/2504.15362), and [grounding with feedback (CVPR 2025)](https://arxiv.org/abs/2404.06510).
+- **Spatial understanding and grounding.** Helping models locate fine-grained visual evidence and reason about spatial relationships: [Pointing at Parts (CVPR 2026)](https://github.com/seantsai1105/Pointing-at-Parts) and [quantitative spatial reasoning (EMNLP 2024)](https://arxiv.org/abs/2409.09788).
+- **Data for visual learning.** Improving supervision through [label transfer (ICLR 2024)](https://openreview.net/forum?id=ChHx5ORqF0) and [efficient annotation (CVPR 2021)](https://arxiv.org/abs/2104.12690).
+
+See my [publications]({{ '/publications/' | relative_url }}) and [Google Scholar](https://scholar.google.com/citations?user=cL05XGsAAAAJ), or get in touch by [email](mailto:andrewliao11@gmail.com).
 
 <details>
 <summary>Previous experiences</summary>
-Prior to my Ph.D., I was a visiting student at Vector Institute and USC in 2018 and 2017, respectively. I was fortunate to start by AI research at National Tsing Hua University, supervised by Prof. Min Sun.
+During my Ph.D., I interned at NVIDIA's Toronto AI Lab in 2022–2023 and Amazon's Astros team in 2024. Earlier, I was a visiting student at Vector Institute and USC in 2018 and 2017, respectively. I began my AI research at National Tsing Hua University, supervised by Prof. Min Sun.
 </details>
