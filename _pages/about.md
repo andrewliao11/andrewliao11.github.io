@@ -2,7 +2,7 @@
 layout: about
 title: This is Andrew!
 permalink: /
-subtitle: ByteDance · Multimodal learning and video understanding
+subtitle: '<span style="color: #3c8cff;">ByteDance</span> · Multimodal learning and video understanding'
 
 profile:
   align: right
@@ -14,7 +14,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I work on **video large language models at ByteDance**, spanning post-training, evaluation, video compression, and audio-visual alignment. I completed my Ph.D. at the [University of Toronto](https://www.utoronto.ca) and Vector Institute in 2025, advised by [Prof. Sanja Fidler](https://www.cs.utoronto.ca/~fidler/).
+I work on **video large language models at <span style="color: #3c8cff;">ByteDance</span>**, spanning post-training, evaluation, video compression, and audio-visual alignment. I completed my Ph.D. at the [University of Toronto](https://www.utoronto.ca) and Vector Institute in 2025, advised by [Prof. Sanja Fidler](https://www.cs.utoronto.ca/~fidler/).
 
 My research centers on **multimodal models that reason from visual and auditory evidence**. My long-term goal is to develop models that actively gather evidence, use tools and external knowledge, and refine their actions through interaction and feedback. I am particularly interested in how models can learn where to look, what to listen to, and when to investigate further.
 
