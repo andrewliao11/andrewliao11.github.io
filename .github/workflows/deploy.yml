@@ -6,6 +6,7 @@ on:
       - master
       - main
     paths:
+      - "skydive-prototype/**"
       - "assets/**"
       - "**.html"
       - "**.js"
@@ -30,6 +31,7 @@ on:
       - master
       - main
     paths:
+      - "skydive-prototype/**"
       - "assets/**"
       - "**.html"
       - "**.js"
@@ -82,6 +84,18 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Overlay personal site
+        run: |
+          cp skydive-prototype/index.html _site/index.html
+          cp skydive-prototype/publications.html _site/publications.html
+          cp skydive-prototype/{styles.css,minimal.css,roam.css} _site/
+          cp skydive-prototype/{app.js,roam.js} _site/
+          cp skydive-prototype/source-{home,publications}.html _site/
+          cp skydive-prototype/toffee-*-small.png _site/
+          cp skydive-prototype/yuan_hong_liao_UofT_resume.pdf _site/
+          mkdir -p _site/assets/fonts _site/assets/img
+          cp skydive-prototype/assets/fonts/* _site/assets/fonts/
+          cp skydive-prototype/assets/img/prof_pic.jpg _site/assets/img/
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
