@@ -48,3 +48,8 @@
 
 .toffee-perch { pointer-events: none; }
 .toffee-perch #cat-home { pointer-events: auto; }
+
+/* Toffee is desktop-only. */
+@media (max-width: 760px), (hover: none) and (pointer: coarse) {
+  .toffee-perch, #cat-toggle { display: none !important; }
+}
