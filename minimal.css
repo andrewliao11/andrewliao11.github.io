@@ -108,3 +108,10 @@ body, h1, h2, h3, .intro h1, .section h2, .pub-body h3, .pub-card h3 { font-fami
 #publications .citation-toggle { padding: 0; border: 0; border-bottom: 1px solid var(--accent); background: none; color: var(--ink); font-size: 12px; font-weight: 800; line-height: inherit; cursor: pointer; }
 #publications .citation-toggle:hover { color: var(--accent); }
 #publications .citation-text { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); padding: 12px; font-size: 11px; line-height: 1.5; border-radius: 8px; margin: 8px 0 0; }
+
+.landing { grid-template-columns: 1fr; }
+
+
+/* Original portrait on desktop only. */
+@media (min-width: 701px) { .landing { grid-template-columns: minmax(0, 1fr) 220px; gap: 48px; } }
+@media (max-width: 700px) { .small-portrait { display: none; } }
