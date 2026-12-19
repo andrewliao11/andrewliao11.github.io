@@ -1,0 +1,50 @@
+.toffee-rail[hidden], #cat-surprise[hidden], #cat-home[hidden], .cat-area[hidden] { display: none !important; }
+.toffee-rail { position: relative; flex: 1 1 auto; max-width: 300px; height: 48px; overflow: hidden; }
+#cat-surprise:not([hidden]) { position: absolute; bottom: 0; width: 56px; height: 35px; display: block; pointer-events: none; }
+.toffee-sprite { display: block; width: 56px; height: 35px; background: url("toffee-sit-small.png") center bottom / auto 35px no-repeat; image-rendering: pixelated; }
+#cat-surprise.walking .toffee-sprite { background-image: url("toffee-cycle-small.png"); background-size: 400% 100%; animation: toffee-walk 0.8s steps(1, end) infinite; }
+#cat-surprise.facing-left .toffee-sprite { transform: scaleX(-1); }
+@keyframes toffee-walk {
+  0% { background-position: 0% 50%; }
+  25% { background-position: 33.333% 50%; }
+  50% { background-position: 66.667% 50%; }
+  75%, 100% { background-position: 100% 50%; }
+}
+#cat-home { border: 0; background: none; color: var(--muted); font: inherit; font-size: 12px; cursor: pointer; padding: 4px; }
+#cat-home:focus-visible, #cat-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  #cat-surprise { transition: none !important; }
+  #cat-surprise.walking .toffee-sprite { animation: none; }
+}
+
+.cat-area { padding-bottom: 0; }
+#cat-surprise.walking:not([hidden]) { bottom: -5px; }
+
+#cat-surprise.rolling:not([hidden]) { bottom: -1px; }
+#cat-surprise.rolling .toffee-sprite { background-image: url("toffee-roll-small.png"); background-size: 400% auto; animation: toffee-roll 3.6s steps(1, end) 1 both; }
+@keyframes toffee-roll {
+  0%, 100% { background-position: 0% 100%; }
+  16%, 83% { background-position: 33.333% 100%; }
+  33%, 66% { background-position: 66.667% 100%; }
+  50% { background-position: 100% 100%; }
+}
+@media (prefers-reduced-motion: reduce) { #cat-surprise.rolling .toffee-sprite { animation: none; } }
+
+#cat-surprise.sleeping:not([hidden]) { bottom: -1px; }
+#cat-surprise.sleeping .toffee-sprite { background-image: url("toffee-sleep-small.png"); background-size: 400% auto; animation: toffee-sleep 6s steps(1, end) infinite; }
+@keyframes toffee-sleep {
+  0%, 100% { background-position: 0% 100%; }
+  16%, 83% { background-position: 33.333% 100%; }
+  33%, 66% { background-position: 66.667% 100%; }
+  50% { background-position: 100% 100%; }
+}
+@media (prefers-reduced-motion: reduce) { #cat-surprise.sleeping .toffee-sprite { animation: none; } }
+/* A small perch in the header-to-content gap, without shifting the page. */
+.site-header { position: relative; }
+.toffee-perch[hidden] { display: none !important; }
+.toffee-perch { position: absolute; top: 100%; right: max(18px, calc((100% - 880px) / 2)); height: 30px; display: flex; align-items: flex-end; gap: 6px; z-index: 2; }
+.toffee-perch .toffee-rail { flex: 0 0 140px; width: 140px; height: 48px; }
+.toffee-perch #cat-home { flex: none; line-height: 1; padding: 4px; }
+
+.toffee-perch { pointer-events: none; }
+.toffee-perch #cat-home { pointer-events: auto; }

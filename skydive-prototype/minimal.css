@@ -1,0 +1,110 @@
+:root { --bg:#f8f8fb; --ink:#202332; --muted:#5b6272; --line:#d4d7e3; --accent:#5c3db4; }
+:root[data-theme="dark"] { --bg:#141522; --ink:#f3f2fb; --muted:#b8bdd0; --line:#414659; --accent:#c4b5fd; }
+main a:hover { color:var(--accent); }
+body { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.65; }
+.wrap { width: min(880px, calc(100% - 48px)); margin: 0 auto; }
+a { color: inherit; }
+.site-header { position: static; background: var(--bg); border-bottom: 1px solid var(--line); }
+.nav { min-height: 68px; display: flex; align-items: center; gap: 28px; padding: 0; }
+.brand { font-size: 15px; font-weight: 700; letter-spacing: 0; text-decoration: none; white-space: nowrap; }
+.nav nav { margin-left: auto; display: flex; align-items: center; gap: 22px; }
+.nav nav a, .theme { font-size: 14px; font-weight: 500; }
+.theme { padding: 6px 10px; border: 1px solid var(--line); border-radius: 5px; background: transparent; color: var(--ink); white-space: nowrap; }
+.landing { display: grid; grid-template-columns: minmax(0, 1fr) 180px; gap: 56px; align-items: center; padding: 64px 0 22px; }
+.intro { max-width: 590px; }
+.intro-kicker { color: var(--accent); font-size: 14px; font-weight: 600; margin: 0 0 8px; }
+.intro h1 { font: 600 34px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -0.025em; margin: 0 0 22px; }
+.intro h1 span { color: var(--muted); font-size: 0.58em; font-weight: 400; font-style: normal; }
+.intro p:not(.intro-kicker) { margin: 0 0 14px; color: var(--ink); }
+.intro-links { display: flex; gap: 22px; margin-top: 24px; font-weight: 600; font-size: 14px; }
+.intro-links a, .simple-footer a { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.small-portrait { margin: 0; }
+.small-portrait img { display: block; width: 180px; height: 220px; object-fit: cover; object-position: center 30%; border-radius: 4px; }
+.cat-area { min-height: 40px; display: flex; align-items: flex-end; gap: 12px; padding-bottom: 24px; }
+#cat-toggle { border: 0; background: none; color: var(--accent); font-size: 17px; cursor: pointer; padding: 4px; }
+#cat-surprise:not([hidden]) { display: flex; align-items: end; gap: 6px; color: var(--muted); }
+#cat-surprise img { width: auto; height: 70px; image-rendering: pixelated; }
+[hidden] { display: none !important; }
+.simple-footer { background: transparent; color: var(--muted); padding: 0; border-top: 1px solid var(--line); font-size: 13px; }
+.simple-footer .wrap { display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; }
+.simple-footer a { margin-left: 14px; }
+.section { padding: 54px 0 64px; border: 0; }
+.section h2 { font: 600 30px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -0.02em; }
+.eyebrow { color: var(--accent); font-size: 12px; letter-spacing: 0.03em; }
+.section-top, .section-heading { gap: 24px; }
+.themes { border-radius: 4px; }
+.pub-grid { display: grid; grid-template-columns: 1fr; gap: 0; }
+.pub-card { display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 18px; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; padding: 20px 0; overflow: visible; }
+.pub-card img { width: 150px; height: 96px; object-fit: contain; border-radius: 3px; }
+.pub-body { padding: 0; }
+.pub-body h3 { font: 600 17px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 4px 0 8px; }
+.pub-author, .pub-venue { color: var(--muted); font-size: 13px; }
+.news-row { border-color: var(--line); }
+@media (max-width: 700px) { .wrap { width: min(100% - 36px, 880px); } .nav { flex-wrap: wrap; gap: 12px 18px; padding: 16px 0; } .nav nav { order: 3; width: 100%; margin: 0; flex-wrap: wrap; gap: 16px; } .theme { margin-left: auto; } .landing { grid-template-columns: 1fr 100px; gap: 24px; padding: 42px 0 20px; } .small-portrait img { width: 100px; height: 130px; } .intro h1 { font-size: 28px; } }
+@media (max-width: 480px) { .landing { display: flex; flex-direction: column-reverse; align-items: flex-start; } .pub-card { grid-template-columns: 1fr; } .simple-footer .wrap { flex-direction: column; } .simple-footer a:first-child { margin-left: 0; } }
+
+
+#vidi3 .pub-body { grid-column: 1 / -1; }
+
+.identity-facts { font-size: 18px; line-height: 1.5; }
+.intro .identity-facts p { margin: 0 0 8px; }
+.identity-facts strong { font-weight: 700; }
+.intro-links { flex-wrap: wrap; }
+.profile-background { padding: 0 0 48px; max-width: 880px; }
+.profile-background h2 { font-size: 20px; }
+.profile-background p { max-width: 660px; }
+
+.bio-more { margin: 18px 0 0; max-width: 590px; }
+.bio-more summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--accent); }
+.intro .bio-more p { font-size: 15px; line-height: 1.55; margin: 12px 0; }
+
+.identity-facts a { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+@media (min-width: 701px) { .landing { grid-template-columns: minmax(0,1fr) 220px; gap: 48px; } .small-portrait img { width: 220px; height: 270px; } }
+
+
+.intro p.coffee-invite { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+.intro .coffee-invite + .intro-links { margin-top: 12px; }
+@font-face { font-family: "Geist"; src: url("assets/fonts/Geist-VariableFont_wght.ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("assets/fonts/Geist-Italic-VariableFont_wght.ttf") format("truetype"); font-style: italic; font-weight: 100 900; font-display: swap; }
+body, h1, h2, h3, .intro h1, .section h2, .pub-body h3, .pub-card h3 { font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+
+/* A denser reading rhythm for the full publications list. */
+#publications { padding-top: 42px; }
+#publications .section-intro { margin: 12px 0 20px; }
+#publications .pub-card { padding: 14px 0; }
+#publications .pub-meta { margin-bottom: 4px; }
+#publications .pub-body h3 { margin: 2px 0 5px; }
+#publications .pub-author, #publications .pub-venue { margin-bottom: 4px; }
+#publications .pub-links { padding-top: 6px; }
+#publications .citation { margin-top: 5px; }
+
+/* Publication entries use the text-first Vidi3 layout. */
+#publications .pub-card { grid-template-columns: minmax(0, 1fr); }
+
+/* Compact publication entries. */
+#publications .pub-card { padding: 9px 0; }
+#publications .pub-meta { margin-bottom: 2px; }
+#publications .pub-body h3 { margin: 0 0 3px; }
+#publications .pub-body > p { margin: 0 0 3px; }
+#publications .pub-author, #publications .pub-venue { line-height: 1.35; }
+#publications .pub-links { padding-top: 3px; }
+#publications .citation { margin-top: 2px; }
+
+/* Group papers by year without hiding them. */
+#publications { padding-top: 24px; }
+#publications .section-intro { margin: 8px 0 12px; }
+#publications .pub-year { margin-top: 10px; }
+#publications .pub-year-heading { font-size: 16px; line-height: 1.25; margin: 0 0 4px; }
+#publications .pub-year-list { padding-left: 14px; border-left: 1px solid var(--line); }
+
+
+#publications .pub-year-list { border-left: 0; }
+
+/* More separation between year groups than between papers. */
+#publications .pub-year + .pub-year { margin-top: 24px; }
+
+/* Inline BibTeX control with the publication links. */
+#publications .pub-links { align-items: baseline; }
+#publications .citation-toggle { padding: 0; border: 0; border-bottom: 1px solid var(--accent); background: none; color: var(--ink); font-size: 12px; font-weight: 800; line-height: inherit; cursor: pointer; }
+#publications .citation-toggle:hover { color: var(--accent); }
+#publications .citation-text { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); padding: 12px; font-size: 11px; line-height: 1.5; border-radius: 8px; margin: 8px 0 0; }
